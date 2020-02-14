@@ -7,6 +7,11 @@ This callback being called every game tick
 ### Events
 `ref = callbacks.AddEvent( handler )`
 
+This callback raised when game event comes in
+
+Handler accepts **IGameEvent** object
+`function event_handler( event ) log.Msg( event:GetName() )  end`
+
 ### Keys
 
 `function handler( key ) end`
