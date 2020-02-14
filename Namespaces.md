@@ -1,13 +1,6 @@
 ## **global**
 * engineclient() returns **CSource2EngineToClient**
 
-**CSource2EngineToClient** methods:
-* ClientCmd( string ) _executes console command_
-
-`client = global.engineclient()`
-
-`client:ClientCmd("say hello")`
-
 ## **log**
 * Msg( string ) print message to game console
 
