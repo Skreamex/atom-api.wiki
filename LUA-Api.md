@@ -8,12 +8,12 @@ Namespace **global**
 
 `client:ClientCmd("say hello")`
 
-Namespace **log**
+# Namespace **log**
 * Msg( string ) print message to game console
 
 `log.Msg("hello")`
 
-Namespace **dota**
+# Namespace **dota**
 
 `GetAllTowers(bool enemy)` returns all enemy or ally towers
 
