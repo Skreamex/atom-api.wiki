@@ -1,6 +1,3 @@
-
-
-# Callbacks
 ### Think
 This callback being called every game tick
 
