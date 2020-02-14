@@ -15,8 +15,10 @@ Handler accepts **IGameEvent** object
 
 ### Keys
 
-`function handler( key ) end`
+`function up_handler( key ) end`
 
-`keys.AddKeyUp( handler )`
+`function down_handler( key ) end`
 
-### keys
+`keys.AddKeyUp( up_handler )`
+
+`keys.AddKeyDown( down_handler )`
