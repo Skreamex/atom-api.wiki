@@ -1,4 +1,5 @@
-Namespace **global**
+# Namespaces
+## **global**
 * engineclient() returns **CSource2EngineToClient**
 
 **CSource2EngineToClient** methods:
@@ -8,12 +9,12 @@ Namespace **global**
 
 `client:ClientCmd("say hello")`
 
-# Namespace **log**
+## **log**
 * Msg( string ) print message to game console
 
 `log.Msg("hello")`
 
-# Namespace **dota**
+## **dota**
 
 `GetAllTowers(bool enemy)` returns all enemy or ally towers
 
@@ -46,3 +47,13 @@ This callback being called every game tick
 `function think() log.Msg("tick") end`
 
 `ref = callbacks.AddThink( think )`
+### Events
+`ref = callbacks.AddEvent( handler )`
+
+### Keys
+
+`function handler( key ) end`
+
+`keys.AddKeyUp( handler )`
+
+### keys
