@@ -30,16 +30,16 @@
 
 ## CEntity
 ### methods
-* GetOrigin()
-* GetRotation()
-* IsTower()
-* IsIllusion()
-* Index()
-* GetHealth()
-* GetMaxHealth()
-* IsFacingMe(float tolerance)
-* GetTeam()
-* HasAffectedBy( buffName )
+* Vector GetOrigin()
+* Vector GetRotation()
+* bool IsTower()
+* bool IsIllusion()
+* int Index()
+* int GetHealth()
+* int GetMaxHealth()
+* bool IsFacingMe(float tolerance)
+* int GetTeam()
+* bool HasModifier( buffName )
 
 
 ## CDotaAbility !!! Only for local player !!!
