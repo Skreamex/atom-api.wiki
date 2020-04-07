@@ -20,7 +20,7 @@
 
 `Action_AttackUnit( int UnitIndex )` attack a unit (hero/creep)
 
-`Action_CastSpellNoTarget( int SpellIndex )` cast spell, i.e. _ShadowRaze_ (hero/creep)
+`CastSpellNoTarget( int SpellIndex, CEntity * caster )` cast spell, i.e. _ShadowRaze_ (hero/creep)
 
 `GetLocalHeroAvgDamage()` returns local hero avarage physical damage
 
@@ -29,5 +29,3 @@
 `GetDOTATime()` returns current time including negative time
 
 `IsPaused()` is game paused?
-
-`GetAbilityByIndex(int index)` returns local hero ability by index ( 0 to 5 )
