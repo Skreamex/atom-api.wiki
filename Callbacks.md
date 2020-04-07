@@ -1,7 +1,8 @@
 ### Think
 This callback being called every game tick
+Argument #1: engine renderer
 
-`function think() log.Msg("tick") end`
+`function think(renderer) log.Msg("tick") end`
 
 `ref = callbacks.AddThink( think )`
 ### Events
