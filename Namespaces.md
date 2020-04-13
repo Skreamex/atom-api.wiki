@@ -1,5 +1,4 @@
-## **global**
-* engineclient() returns **CSource2EngineToClient**
+
 
 ## **log**
 * Msg( string ) print message to game console
@@ -7,6 +6,8 @@
 `log.Msg("hello")`
 
 ## **dota**
+
+`dota.ExecuteCommand(string command)` execute client command
 
 `GetAllTowers(bool enemy)` returns all enemy or ally towers
 
