@@ -7,7 +7,7 @@
 ` gui.CreateCheckbox({"hero", "Techies"}, "Use Force Staff")`
 
 # Classes
-## **CreateCheckbox**
+## **CCheckBox**
 ### Methods
 * bool Get() - returns value
 * void Set( bool value ) - set value
