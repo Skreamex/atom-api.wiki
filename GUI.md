@@ -20,3 +20,17 @@
 ### Methods
 * bool Get() - returns value
 * void Set( bool value ) - set value
+
+# Callbacks
+## AddOnCheckboxChanged(CCheckBox caller, bool old_value, bool new_value)
+* caller - checkbox that raised event
+* old_value - previous value
+* new_value - new value (current)
+### Usage
+`cb2 = gui.AddOnCheckboxChanged(on_cb_changed)`
+`function on_cb_changed(checkbox, old, new)
+	if checkbox == option then
+		log.Msg(tostring(old) .. " " .. tostring(new))
+	end
+
+end`
