@@ -37,6 +37,8 @@
 * int Index()
 * int GetHealth()
 * int GetMaxHealth()
+* float GetMana()
+* float GetMaxMana()
 * bool IsFacingMe(float tolerance)
 * int GetTeam()
 * bool HasModifier( buffName )
