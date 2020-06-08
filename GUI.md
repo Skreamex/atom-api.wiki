@@ -28,6 +28,7 @@
 * new_value - new value (current)
 ### Usage
 `cb2 = gui.AddOnCheckboxChanged(on_cb_changed)`
+
 `function on_cb_changed(checkbox, old, new)
 	if checkbox == option then
 		log.Msg(tostring(old) .. " " .. tostring(new))
