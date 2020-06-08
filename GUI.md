@@ -29,9 +29,10 @@
 ### Usage
 `cb2 = gui.AddOnCheckboxChanged(on_cb_changed)`
 
-`function on_cb_changed(checkbox, old, new)
-	if checkbox == option then
-		log.Msg(tostring(old) .. " " .. tostring(new))
-	end
+`local option = gui.CreateCheckbox({ "hero", "Techies" }, "techies + test debug")`
 
-end`
+`function on_cb_changed(checkbox, old, new)`
+`	if checkbox == option then`
+`		log.Msg(tostring(old) .. " " .. tostring(new))`
+`	end`
+`end`
