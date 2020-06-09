@@ -3,7 +3,7 @@
 ## Methods
 ### int Width()
 
-`local sw = screen.Width()
+`local sw = screen.Width()`
 
 ### int Height()
 
