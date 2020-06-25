@@ -41,7 +41,8 @@
 * float GetMaxMana()
 * bool IsFacingMe(float tolerance)
 * int GetTeam()
-* bool HasModifier( buffName )
+* bool HasModifier( string buffName )
+* void SetColor( Color clr )
 
 
 ## CDotaAbility !!! Only for local player !!!
