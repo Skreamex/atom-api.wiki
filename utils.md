@@ -8,7 +8,7 @@
 
 `local w2s = utils.ScreenPosition( entity:GetOrigin() )`
 
-`if w2z.Z > 0 then DrawStuff(...) end`
+`if w2s.Z > 0 then DrawStuff(...) end`
 ***
 
 ## Vector CalcAngle( Vector source, Vector destination) - calculate angles between two vectors
