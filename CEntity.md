@@ -1,4 +1,7 @@
 ### methods
+* ## bool IsVisible()
+### returns if entity in for or not
+***
 * ## Vector GetOrigin()
 * ## Vector GetRotation()
 * ## bool IsTower()
