@@ -1,10 +1,19 @@
 # Methods
 * ## int GetLevel()
 ### returns current ability level
+
+
 * ## float GetCooldown()
 ### returns ability current cooldown (if it was casted)
+
+
 * ## float GetCooldownLen()
 ### returns ability total cooldown
+
+
+
+
+
 * ## int ManaCost()
 ### returns ability mana cost
 * ## bool IsHidden()
