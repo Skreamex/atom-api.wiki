@@ -3,7 +3,7 @@
 ### returns current ability level
 ***
 * ## float GetCooldown()
-### returns ability current cooldown (if it was casted)
+### returns ability current cooldown (if it has been casted)
 ***
 * ## float GetCooldownLen()
 ### returns ability total cooldown
