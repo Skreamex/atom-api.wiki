@@ -11,5 +11,5 @@
 ### returns is ability hidden?
 * ## bool AutoCastState()
 ### returns autocast state
-* ## bool IsCastable([CEntity](sex.com) owner)
+* ## bool IsCastable([CEntity](https://github.com/Skreamex/atom-api/wiki/CEntity) owner)
 ### returns can ability be casted
