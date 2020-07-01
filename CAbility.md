@@ -1,0 +1,15 @@
+# Methods
+* ## int GetLevel()
+### returns current ability level
+* ## float GetCooldown()
+### returns ability current cooldown (if it was casted)
+* ## float GetCooldownLen()
+### returns ability total cooldown
+* ## int ManaCost()
+### returns ability mana cost
+* ## bool IsHidden()
+### returns is ability hidden?
+* ## bool AutoCastState()
+### returns autocast state
+* ## bool IsCastable([CEntity](sex.com) owner)
+### returns can ability be casted
