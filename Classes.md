@@ -44,6 +44,7 @@
 * bool HasModifier( string buffName )
 * void SetColor( Color clr )
 * [CAbility](sex.com) GetAbility( int Slot )
+
 `local ability = enemy:GetAbility( 0 ) `
 
 ## CDotaAbility !!! Only for local player !!!
