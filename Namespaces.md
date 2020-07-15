@@ -11,6 +11,8 @@
 
 `GetAllTowers(bool enemy)` returns all enemy or ally towers
 
+`GetAllIllusions()` returns all illusions (enemy & ally)
+
 `GetAllLaneCreeps(bool enemy, otional float range)` returns all enemy or ally _creeps_ within given **range**
 
 `GetAllHeroes(bool enemy, otional float range)` returns all enemy or ally _heroes_ within given **range**
