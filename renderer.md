@@ -10,10 +10,10 @@
 ### void RectFMC(float X, float Y, float Width, float Height, const Color& c1, const Color& c2,  const Color& c3, const Color& c4)
 
 # Images
-## CLuaImage LoadImageFromGame(x0, y0, x1, y1, Color)
+## CLuaImage LoadImageFromGame(string path)
 ### returns an instance to image
 # Methods
-## void Draw(string path)
+## void Draw(float x, float y)
 ## int Width()
 ## int Height()
 
