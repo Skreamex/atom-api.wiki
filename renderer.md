@@ -1,5 +1,6 @@
 # Methods
-## void Line(x0, y0, x1, y1, Color)
+## Line
+### void Line(x0, y0, x1, y1, Color c, float thickness)
 ## Simple rect
 ### void Rect(float x, float y, float width, float height, Color c, float rounding float thickness)
 ## Rect Filled
