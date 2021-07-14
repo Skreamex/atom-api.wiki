@@ -19,8 +19,9 @@
 
 # Example
 intitialize
+
 `local image = renderer.LoadImageFromGame("panorama/images/spellicons/abaddon_aphotic_shield_alliance_png.vtex_c")`
 
-
 render
+
 `image:Draw(150, 350)`
