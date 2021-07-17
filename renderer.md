@@ -14,6 +14,7 @@
 ### returns an instance to image
 # Methods
 ## void Draw(float x, float y)
+## void DrawF(float x, float y, floaw width, float height)
 ## int Width()
 ## int Height()
 
