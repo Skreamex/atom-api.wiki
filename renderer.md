@@ -1,6 +1,6 @@
 # Methods
 ## Text
-### void AddText(bool bVertCenter, bool bHorCenter, float X, float Y, float Width, float Height, Color color, string text)
+### void Text(bool bVertCenter, bool bHorCenter, float X, float Y, float Width, float Height, Color color, string text)
 
 
 
