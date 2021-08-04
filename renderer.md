@@ -1,4 +1,9 @@
 # Methods
+## Text
+### void AddText(bool bVertCenter, bool bHorCenter, float X, float Y, float Width, float Height, Color color, string text)
+
+
+
 ## Line
 ### void Line(x0, y0, x1, y1, Color c, float thickness)
 ## Simple rect
