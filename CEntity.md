@@ -2,7 +2,7 @@
 * ## string GetName()
 ### returns entity name i.e **npc_dota_hero_nevermore**
 * ## bool IsVisible()
-### returns if entity in for or not
+### returns if entity in fog of war or not
 ***
 * ## Vector GetOrigin()
 * ## Vector GetRotation()
