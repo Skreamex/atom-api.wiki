@@ -18,8 +18,7 @@
 ## CLuaImage LoadImageFromGame(string path)
 ### returns an instance to image
 # Methods
-## void Draw(float x, float y)
-## void DrawF(float x, float y, floaw width, float height)
+## void Draw(float X, float Y, float Width, float Height, float Rounding, Color c)
 ## int Width()
 ## int Height()
 
@@ -30,4 +29,6 @@ intitialize
 
 render
 
-`image:Draw(150, 350)`
+## void Draw(float X, float Y, float Width, float Height, float Rounding, const Color& c)
+
+`image:Draw(150, 350, 150, 150, 0, Color)`
