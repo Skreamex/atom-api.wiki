@@ -11,7 +11,8 @@
 * caption - text to display
 * min - minimal value
 * max - maximal value
-* value - default set value (once)
+* value - default set value (once)   
+
 
 `local slider = gui.CreateSlider({"hero", "Techies"}, "Mana Threshold", 0, 100, 0)`
 
@@ -19,6 +20,7 @@
 * path - where to create control 
 * caption - text to display
 * item_array - array of strings 
+
 `local option2 = gui.CreateList({ "hero", "Techies" }, "test array", {"1", "2", "3", "4"})`
 
 # Classes
