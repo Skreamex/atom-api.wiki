@@ -1,12 +1,12 @@
 # namespace GUI ("gui")
 ## Methods
-## **CreateCheckbox(path, caption)**
+## **CreateCheckbox( path, caption )**
 * path - where to create control 
 * caption - text to display
 
 ` gui.CreateCheckbox({"hero", "Techies"}, "Use Force Staff")`
 
-## CreateSlider( path, caption, min, max, value)
+## CreateSlider( path, caption, min, max, value )
 * path - where to create control 
 * caption - text to display
 * min - minimal value
@@ -15,11 +15,22 @@
 
 `local slider = gui.CreateSlider({"hero", "Techies"}, "Mana Threshold", 0, 100, 0)`
 
+## CreateList( path, caption, item_array )
+* path - where to create control 
+* caption - text to display
+* item_array - array of strings 
+`local option2 = gui.CreateList({ "hero", "Techies" }, "test array", {"1", "2", "3", "4"})`
+
 # Classes
 ## **CCheckBox**
 ### Methods
 * bool Get() - returns value
 * void Set( bool value ) - set value
+
+## **CList**
+### Methods
+* int Get() - returns value
+* void Set( int value ) - set value
 
 # Callbacks
 ## AddOnCheckboxChanged(CCheckBox caller, bool old_value, bool new_value)
