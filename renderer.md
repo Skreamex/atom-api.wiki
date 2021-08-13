@@ -2,6 +2,18 @@
 ## Text
 ### void Text(bool bVertCenter, bool bHorCenter, float X, float Y, float Width, float Height, Color color, string text)
 
+## Set Font Size
+### void SetFontSize(float f) 
+
+## Get Text Size
+### GetTextSize(float font_size, float max_width,  const string& text)
+### this function will return object CTextSize
+
+# CTextSize class
+## Methods
+### float W() - returns actual width
+### float H() - returns actual height
+
 
 
 ## Line
