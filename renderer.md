@@ -5,8 +5,10 @@
 ## Set Font Size
 ### void SetFontSize(float f) 
 
+_note: this function sets global variable, dont forget to restore it (default size = 14)_
+
 ## Get Text Size
-### GetTextSize(float font_size, float max_width,  const string& text)
+### GetTextSize(float font_size, float max_width, string text)
 ### this function will return object CTextSize
 
 # CTextSize class
