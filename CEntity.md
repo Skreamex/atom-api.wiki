@@ -1,4 +1,11 @@
 ### methods
+
+* ## int GetBuffCount()
+### returns number of buffs on current entity
+* ## CDOTA_Modifier GetBuff(int index)
+### return buff at _index_
+
+
 * ## string GetName()
 ### returns entity name i.e **npc_dota_hero_nevermore**
 * ## bool IsVisible()
