@@ -31,6 +31,8 @@
 
 `float GetDOTATime()` returns current time including negative time
 
+`float GetGameTime()` returns current game time for out purposes (check byffs, cd, etc)
+
 `bool IsPaused()` is game paused?
 
 `GetEntity( int index )` returns entity by give index
