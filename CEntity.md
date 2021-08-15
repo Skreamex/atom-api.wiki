@@ -5,7 +5,7 @@
 * ## [CDOTA_Modifier](https://github.com/Skreamex/atom-api/wiki/CDOTA_Modifier) GetModifier(int index)
 ### return buff at _index_
 
-* ## [CDOTA_Modifier](https://github.com/Skreamex/atom-api/wiki/CDOTA_Modifier) CDOTA_Modifier GetModifierByName(string name)
+* ## [CDOTA_Modifier](https://github.com/Skreamex/atom-api/wiki/CDOTA_Modifier) GetModifierByName(string name)
 ### returns buff by name if exists, otherwise _nil_
 
 * ## string GetName()
