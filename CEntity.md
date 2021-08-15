@@ -2,7 +2,7 @@
 
 * ## int GetBuffCount()
 ### returns number of buffs on current entity
-* ## CDOTA_Modifier GetBuff(int index)
+* ## [CDOTA_Modifier](https://github.com/Skreamex/atom-api/wiki/CDOTA_Modifier) GetBuff(int index)
 ### return buff at _index_
 
 
