@@ -27,5 +27,7 @@
 * ## bool HasModifier( string buffName )
 * ## void SetColor( Color clr )
 * ## [CAbility](https://github.com/Skreamex/atom-api/wiki/CAbility) GetAbility( int Slot )
+* ## bool IsHero()
+* ## bool IsTower()
 
 `local ability = enemy:GetAbility( 0 ) `
