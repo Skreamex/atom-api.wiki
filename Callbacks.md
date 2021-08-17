@@ -10,7 +10,7 @@ Simply add this function to script
 
 This callback being raised when game event comes in
 
-Handler accepts **IGameEvent** object
+Handler accepts [IGameEvent](https://github.com/Skreamex/atom-api/wiki/Classes#igameevent) object
 
 Simply add this function to script
 
