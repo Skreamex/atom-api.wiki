@@ -1,25 +1,21 @@
-### Think
-This callback being called every game tick
-Argument #1: engine renderer
+### Frame
+This callback being called every game frame
 
-`function think(renderer) log.Msg("tick") end`
+Simply add this function to script
 
-`ref = callbacks.AddThink( think )`
+`function OnGameFrame() log.Msg("frame") end`
+
 ### Events
-`ref = callbacks.AddEvent( handler )`
 
-This callback raised when game event comes in
+
+This callback being raised when game event comes in
 
 Handler accepts **IGameEvent** object
 
-`function event_handler( event ) log.Msg( event:GetName() )  end`
+Simply add this function to script
+
+`function OnGameEvent( event ) log.Msg("event : " .. event:GetName() ) end`
 
 ### Keys
 
-`function up_handler( key ) end`
-
-`function down_handler( key ) end`
-
-`keys.AddKeyUp( up_handler )`
-
-`keys.AddKeyDown( down_handler )`
+TODO: add some documentation
