@@ -16,5 +16,4 @@
 * destination - end point
 * return value is angle ( type = Vector )
 
-### Vector ScreenToWorld()
-* TODO
+## Vector ScreenToWorld() - returns world position of current 2d cursor position 
