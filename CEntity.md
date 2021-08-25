@@ -11,7 +11,7 @@
 * bool IsStunned()
 * bool IsHexed()
 * bool IsDisarmed()
-
+* bool HasScepter()
 
 * ## int GetModifiersCount()
 ### returns number of buffs on current entity
