@@ -6,12 +6,21 @@
 
 ` gui.CreateCheckbox({"hero", "Techies"}, "Use Force Staff")`
 
-## CreateSlider( path, caption, min, max, value )
+## CreateSlider( string[] path, string caption, float min, float max, float value )
 * path - where to create control 
 * caption - text to display
 * min - minimal value
 * max - maximal value
 * value - default set value (once)   
+
+
+## CreateIntSlider( string[] path, string caption, int min, int max, int value )
+* path - where to create control 
+* caption - text to display
+* min - minimal value
+* max - maximal value
+* value - default set value (once)  
+
 
 
 `local slider = gui.CreateSlider({"hero", "Techies"}, "Mana Threshold", 0, 100, 0)`
@@ -35,17 +44,10 @@
 * void Set( int value ) - set value
 
 # Callbacks
-## AddOnCheckboxChanged(CCheckBox caller, bool old_value, bool new_value)
-* caller - checkbox that raised event
-* old_value - previous value
-* new_value - new value (current)
+## OnCheckboxChanged(CCheckBox cb, bool old_value, bool new_value)
+## OnSliderChanged(CSlider slider, float old_value, float new_value)
+## OnIntSliderChanged(CIntSlider slider, int old_value, int new_value)
+## OnListChanged(CDropdownList list, int new_value)
+
 ### Usage
-`cb2 = gui.AddOnCheckboxChanged(on_cb_changed)`
-
-`local option = gui.CreateCheckbox({ "hero", "Techies" }, "techies + test debug")`
-
-`function on_cb_changed(checkbox, old, new)`
-`	if checkbox == option then`
-`		log.Msg(tostring(old) .. " " .. tostring(new))`
-`	end`
-`end`
+# Simply add functions with same names
