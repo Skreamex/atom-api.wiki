@@ -41,7 +41,7 @@
 ## **CList**
 ### Methods
 * int Get() - returns value
-* void Set( int value ) - set value
+* void Set( int value ) - set item index value ( from 0 to items.count - 1 )
 
 # Callbacks
 ## OnCheckboxChanged(CCheckBox cb, bool old_value, bool new_value)
