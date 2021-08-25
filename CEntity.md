@@ -1,5 +1,18 @@
 ### methods
 
+## Entity states
+* bool IsAttackImmune()
+* bool IsMagicImmune()
+* bool IsInvulnerable()
+* bool IsMuted()
+* bool IsRooted()
+* bool IsSelectable()
+* bool IsSilenced()
+* bool IsStunned()
+* bool IsHexed()
+* bool IsDisarmed()
+
+
 * ## int GetModifiersCount()
 ### returns number of buffs on current entity
 * ## [CDOTA_Modifier](https://github.com/Skreamex/atom-api/wiki/CDOTA_Modifier) GetModifier(int index)
