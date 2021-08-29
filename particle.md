@@ -8,6 +8,10 @@
 
 `local part = particle.CreateParticle("particles/items_fx/aura_shivas_ring.vpcf", dota.GetLocalHeroEntity(), 5)`
 
+### SetParticleControl( int particleIndex, ParticleAttachment_t particleAttach, Vector point )
+
+
+
 ### Destroy ( index )
 * index - particle index
 
