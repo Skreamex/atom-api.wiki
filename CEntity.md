@@ -1,7 +1,7 @@
 ### methods
 
 * float GetMagicalArmorValue()
-## returns float value from 0 to 1, including all buffs and debuffs
+### returns float value from 0 to 1, including all buffs and debuffs
 
 ## Entity states
 * bool IsAttackImmune()
