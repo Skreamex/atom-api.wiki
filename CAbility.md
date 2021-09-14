@@ -1,4 +1,8 @@
 # Methods
+
+* ## CEntity GetOwner() - returns ability owner (check for rubick)
+
+
 * ## int GetLevel()
 ### returns current ability level
 ***
