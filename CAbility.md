@@ -1,5 +1,10 @@
 # Methods
 
+* ## float GetSpecialValueFor( string key )
+
+***
+
+
 * ## CEntity GetOwner() - returns ability owner (check for rubick)
 
 ***
