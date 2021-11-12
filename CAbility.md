@@ -2,7 +2,7 @@
 
 * ## CEntity GetOwner() - returns ability owner (check for rubick)
 
-* float GetCastRange() - returns cast range
+* ## float GetCastRange() - returns cast range
 
 
 * ## int GetLevel()
