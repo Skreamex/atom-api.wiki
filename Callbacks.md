@@ -1,3 +1,7 @@
+### Entity adding removing events
+* function OnEntityAdd( entity )
+* function OnEntityRemove( entity )
+
 ### Frame
 This callback being called every game frame
 
